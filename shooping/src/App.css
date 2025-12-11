@@ -1,56 +1,76 @@
-*{
-  margin:0px;
-  padding:0px;
+* {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
+}
 
-
-}
-.headerSection{
-display:flex;
-  justify-content: space-between;
-  padding: 10px;
-  background-color:rgb(197, 99, 99);
-  color:white;
-  padding: 20px;
-}
-.center ul li{
-  list-style:none;
-  display:inline-flex;
-  margin:0px 10px;
-}
-.title{
-  font: size 1rem;
-
-}
-.left{
-  flex:4;
- 
-}
-.center{
-  flex:4;
-  
-}
-.right{
-  flex:4;
-
+/* HEADER */
+.headerSection {
   display: flex;
   justify-content: space-between;
-  padding: 0px 10px;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(197, 99, 99);
+  color: white;
 }
-.bannerBox{
-  margin: 10px 0px;
+
+.center ul li {
+  list-style: none;
+  display: inline-block;
+  margin: 0 12px;
 }
-.bannerBox img{
-width:100%;
-height:40ch;
+
+.title {
+  font-size: 1rem;
 }
-.menImages{
-  display:flex;
-  gap: 10px;
+
+.left,
+.center,
+.right {
+  flex: 4;
 }
-.menImages img{
-  width:220px;
-  height:220px;
-  margin:10px;
+
+.right {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+/* BANNER */
+.bannerBox {
+  margin: 10px 0;
+}
+
+.bannerBox img {
+  width: 100%;
+  height: 40ch;
+  object-fit: cover;      /* keeps image clean */
+  border-radius: 8px;     /* optional */
+}
+
+/* MEN / WOMEN COLLECTION IMAGES */
+.menImages,
+.womenImages {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;        /* images wrap nicely */
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.menImages img,
+.womenImages img {
+  width: 220px;
+  height: 260px;          /* fixed height for equal size */
+  object-fit: cover;      /* make all images same size */
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.menImages img:hover,
+.womenImages img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
 }
